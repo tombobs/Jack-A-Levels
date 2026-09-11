@@ -1,5 +1,7 @@
 # Jack - AQA Mathematics 2027
 
+See the [collection README](../README.md) and [three-subject timetable](../TIMETABLE.md) for the overall September-to-May plan.
+
 Target: D to B. Study: 6–8 hours a week outside the lunchtime maths café, which is available five days a week.
 
 ## Start here

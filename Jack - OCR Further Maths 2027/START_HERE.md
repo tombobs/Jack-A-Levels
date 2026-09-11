@@ -1,5 +1,7 @@
 # Jack - OCR Further Mathematics resit 2027
 
+See the [collection README](../README.md) and [three-subject timetable](../TIMETABLE.md) for the overall September-to-May plan.
+
 ## Qualification assumption
 
 Tom has asked us to use **OCR A, H245, provisionally**. Confirm this and Jack’s optional papers with college before committing to a full study schedule. OCR B/MEI H645 is a different course and is not included here.
@@ -27,6 +29,6 @@ Take both pure core papers and any two optional papers. Each is 90 minutes, 75 m
 
 Start with specimen questions to diagnose gaps. Use 2019–2022 for topic practice and save 2023–2025 for timed mocks where unseen. Use the separate printed answer booklet whenever the question paper calls for it; read any correction notice before attempting the matching paper. Paper counts include some supplementary question material, not extra complete exams.
 
-Keep the existing 6–8 hours for ordinary Mathematics as a Mathematics allocation. No additional weekly workload or target grade has yet been agreed for Further Mathematics or Computer Science.
+The agreed starting workload is 18–22 hours across all three subjects. The timetable starts with seven hours Maths, six Further Maths and seven Computer Science, plus maths café. Further Maths and Computer Science target grades are still to be agreed.
 
 Source: [OCR official assessment resources](https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-a-h235-h245-from-2017/assessment/). All files are unchanged official downloads.
