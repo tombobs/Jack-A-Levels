@@ -6,6 +6,8 @@ The aim is to cover the syllabus by the end of February and complete three round
 
 ## What’s here, and where to start
 
+For university planning, see the [Computer Science foundation-year audit](UNIVERSITY_FOUNDATION_YEAR_AUDIT.md), covering entry requirements, realistic options and questions for admissions based on your achieved grades.
+
 | Folder | What it contains | First session |
 |---|---|---|
 | [AQA Mathematics](Jack%20-%20AQA%20Maths%202027/START_HERE.md) | 27 question papers and matching mark schemes: specimens and 2018–2025. Formula booklets, topic checklist, error log and 2025 examiner reports. | Open the formula booklet and specimen papers. Spend 30 minutes attempting a few pure questions, then mark them. In your next two sessions, sample statistics and mechanics. Record three specific things to work on. |
