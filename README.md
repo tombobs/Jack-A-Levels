@@ -1,5 +1,7 @@
 # Jack’s A-level retakes · 2027
 
+[Topic practice](Topic%20practice/README.md) has 365 original questions, with worked answers on separate pages. For Computer Science use **OCR H446**. The [systems](Jack%20-%20OCR%20Computer%20Science%202027/Systems%20workshops.md) and [programming](Jack%20-%20OCR%20Computer%20Science%202027/Programming%20workshops/README.md) workshops follow that course. Ignore earlier AQA Computer Science instructions.
+
 This folder has your Maths, Further Maths and Computer Science revision materials. Start with a few questions, mark them, and use what you find to choose the next topic. You do not need to work through every PDF in order.
 
 The aim is to cover the syllabus by the end of February and complete three rounds of mocks by **16 May 2027**. The [timetable](TIMETABLE.md) starts at **20 hours a week, plus maths café**, with room to adjust within 18–22 hours. 
